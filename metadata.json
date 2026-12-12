@@ -1,0 +1,8 @@
+{
+  "name": "Weekly Spelling List & Flashcards Maker",
+  "description": "Create printable 100% vector weekly spelling worksheets, word scrambles with answer keys, and cut-out flashcards in US Letter and A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
