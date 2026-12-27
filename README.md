@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Weekly Spelling List & Flashcards Maker
 
 Turn any weekly spelling list into crisp, classroom-ready printable study materials in seconds—right from your browser. **Weekly Spelling List & Flashcards Maker** transforms up to 16 spelling words into a **Read, Trace & Write** practice worksheet, a **Word Scramble** challenge (with an optional Page 2 Answer Key), or auto-paginated **Cut-Out Flashcards** in US Letter and A4 vector PDF formats.
